@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'features/posts/presentation/pages/posts_page.dart';
+import 'features/home/presentation/pages/dashboard_page.dart';
 import 'features/posts/presentation/providers/posts_provider.dart';
 import 'injection_container.dart' as di;
 
@@ -25,7 +26,7 @@ class MyApp extends StatelessWidget {
           colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
           useMaterial3: true,
         ),
-        home: const PostsPage(),
+        home: const DashboardPage(),
       ),
     );
   }
