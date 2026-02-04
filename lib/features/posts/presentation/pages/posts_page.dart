@@ -14,7 +14,6 @@ class _PostsPageState extends State<PostsPage> {
   @override
   void initState() {
     super.initState();
-    // Fetch posts when the page loads
     WidgetsBinding.instance.addPostFrameCallback((_) {
       Provider.of<PostsProvider>(context, listen: false).dispatchGetPosts();
     });
